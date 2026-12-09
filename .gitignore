@@ -4,3 +4,7 @@ __pycache__/
 venv/
 logs/
 .ipynb_checkpoints/
+# MLflow tracking files
+mlflow.db
+mlruns/
+mlartifacts/
